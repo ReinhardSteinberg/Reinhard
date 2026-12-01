@@ -28,7 +28,7 @@ Practice: 1+ years of hands-on experience in Linux Administration and Infrastruc
 ### 📫 Connect with Me
 
 - **Telegram:** @ReinhardFrSteinberg
-- **Discord:** saigack5497
+- **Discord:** reinhardfrsteinberg
 - **Payment Methods:** Welcoming international projects with payments in **USDT** (TRC-20 / BEP-20) 
 
 *Feel free to check out my repositories below to see my clean config files and automation scripts!*
